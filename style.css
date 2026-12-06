@@ -751,3 +751,33 @@ section {
     color: #080d18;
 }
 
+
+
+/* PREMIUM PORTFOLIO ANIMATION */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-attachment: fixed;
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(34,197,94,0.3);
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(34,197,94,0.15);
+}
+
