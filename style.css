@@ -781,3 +781,319 @@ body {
     box-shadow: 0 12px 30px rgba(34,197,94,0.15);
 }
 
+
+
+/* PREMIUM PORTFOLIO ANIMATION */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-attachment: fixed;
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(34,197,94,0.3);
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(34,197,94,0.15);
+}
+
+
+.typing-line {
+    font-size: 25px;
+    margin: 15px 0;
+    color: white;
+}
+
+#typing-text {
+    color: #22c55e;
+    border-right: 3px solid #22c55e;
+    padding-right: 5px;
+    animation: blinkCursor 0.7s infinite;
+}
+
+@keyframes blinkCursor {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* Animated Skill Progress */
+
+.skill-progress {
+    width: 100%;
+    height: 9px;
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.skill-progress span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: #22c55e;
+    border-radius: 20px;
+    animation: fillSkill 2s ease forwards;
+}
+
+@keyframes fillSkill {
+    to {
+        width: var(--skill-width);
+    }
+}
+
+
+/* Animated Skill Cards */
+.skill-level {
+    width: 100%;
+    height: 9px;
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.skill-level span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: #22c55e;
+    border-radius: 20px;
+    animation: skillFill 2s ease forwards;
+}
+
+@keyframes skillFill {
+    to {
+        width: var(--bar-width);
+    }
+}
+
+
+/* Skill Percentage Design */
+.skill-percent {
+    color: #22c55e;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 7px;
+}
+
+
+/* Scroll Reveal Animation */
+.reveal-card {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* PREMIUM PROJECT CARDS */
+
+.project-card {
+    position: relative;
+    background: linear-gradient(145deg, #111c2e, #0b1220);
+    border: 1px solid rgba(34,197,94,0.18);
+    border-radius: 18px;
+    padding: 28px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-12px);
+    border-color: #22c55e;
+    box-shadow: 0 15px 35px rgba(34,197,94,0.18);
+}
+
+.project-number {
+    color: #22c55e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-icon {
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.project-card h3 {
+    color: white;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #aab7c8;
+    line-height: 1.7;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 20px 0;
+}
+
+.project-tags span {
+    background: rgba(34,197,94,0.12);
+    color: #4ade80;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.project-link {
+    display: inline-block;
+    color: #22c55e;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    letter-spacing: 1px;
+}
+
+
+.github-project-btn {
+    display: inline-block;
+    margin-top: 15px;
+    margin-left: 12px;
+    padding: 10px 16px;
+    border: 1px solid #22c55e;
+    border-radius: 8px;
+    color: #22c55e;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.github-project-btn:hover {
+    background: #22c55e;
+    color: #08111f;
+    transform: translateY(-4px);
+}
+
+
+.project-image {
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.08);
+}
+
+
+.whatsapp-contact {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.whatsapp-contact a {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-contact a:hover {
+    background: #128C7E;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(37,211,102,0.3);
+}
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-decoration: none;
+    z-index: 99999;
+    box-shadow: 0 5px 20px rgba(37,211,102,0.4);
+    animation: whatsappPulse 2s infinite;
+}
+
+@keyframes whatsappPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #22c55e;
+    color: #08111f;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 9998;
+    box-shadow: 0 5px 20px rgba(34,197,94,0.3);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    transform: translateY(-6px);
+    background: #4ade80;
+}
+
+.visitor-counter {
+    text-align: center;
+    margin: 25px auto;
+    padding: 15px;
+    color: #4ade80;
+    background: rgba(34,197,94,0.08);
+    border: 1px solid rgba(34,197,94,0.25);
+    border-radius: 12px;
+    width: fit-content;
+    font-size: 15px;
+    font-weight: 600;
+}
